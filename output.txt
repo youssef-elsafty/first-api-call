@@ -1,0 +1,19 @@
+===== Run 1: python first_api_call.py gemini =====
+
+An implication ($P \rightarrow Q$) only requires $Q$ to be true if $P$ happens, while a biconditional ($P \leftrightarrow Q$) means both must always share the same truth value. Think of an implication as "if I study, I pass," whereas a biconditional is "I pass if and only if I study." In the latter, failing to study guarantees you will not pass.
+
+Model:          gemini-3.1-flash-lite
+Input tokens:   46
+Output tokens:  85
+Total tokens:   131
+Estimated cost: $0.000139   (about $0.1390 per 1,000 calls)
+
+===== Run 2: python first_api_call.py gemini_compare =====
+
+An implication ($P \implies Q$) means $P$ is enough to guarantee $Q$, but $Q$ being true doesn't necessarily mean $P$ happened. A biconditional ($P \iff Q$) means they are a matched pair; one is true if and only if the other is true. For example, "if you score 100%, you pass" is an implication, but "you pass if and only if you score 100%" (assuming 100% is the *only* way to pass) is a biconditional.
+
+Model:          gemini-3.5-flash-lite
+Input tokens:   46
+Output tokens:  120
+Total tokens:   166
+Estimated cost: $0.000314   (about $0.3138 per 1,000 calls)
